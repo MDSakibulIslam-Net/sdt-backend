@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "admin_1",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Admin",
+      "phone": "01700000000",
+      "district": "Dhaka",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "user_1",
+      "username": "rahim",
+      "password": "123456",
+      "name": "Rahim Uddin",
+      "phone": "01711111111",
+      "district": "Dhaka",
+      "role": "user",
+      "status": "active",
+      "createdAt": "2025-01-15T00:00:00.000Z"
+    }
+  ],
+  "results": [],
+  "quiz": {
+    "quizId": "quiz_001",
+    "title": "General Knowledge Test",
+    "description": "Test your knowledge",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "timeLimit": 300,
+    "status": "active",
+    "questions": [
+      {
+        "id": "q1",
+        "question": "What is the capital of Bangladesh?",
+        "options": ["Dhaka", "Chittagong", "Rajshahi", "Khulna"],
+        "correct": 0
+      },
+      {
+        "id": "q2",
+        "question": "What is the national flower of Bangladesh?",
+        "options": ["Rose", "Water Lily", "Jasmine", "Sunflower"],
+        "correct": 1
+      },
+      {
+        "id": "q3",
+        "question": "When is Independence Day?",
+        "options": ["21 Feb", "26 March", "16 Dec", "14 April"],
+        "correct": 1
+      }
+    ]
+  }
+}
